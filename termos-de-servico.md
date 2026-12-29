@@ -4,6 +4,8 @@
 
 Estes termos valem para o uso do RPG Unido bot ("bot"), um bot de Discord para mesas de RPG mantido por benrirdawd ("nós"). Ao adicionar o bot a um servidor ou usar suas funções, você concorda com estes termos e com a nossa [Política de Privacidade](politica-de-privacidade.md). Se não concordar, não use o bot.
 
+Este é um bot pessoal, para uso interno das mesas de RPG do responsável. Ele não é um serviço aberto ao público.
+
 ## 1. O que o bot faz
 
 - **Dados:** rola dados com somas e modificadores e mostra o resultado no canal.
@@ -16,15 +18,15 @@ Podemos adicionar, mudar ou remover funções. Uma integração com o Foundry VT
 
 Você precisa ter a idade mínima exigida pelo Discord no seu país e seguir os [Termos de Serviço](https://discord.com/terms) e as [Diretrizes da Comunidade](https://discord.com/guidelines) do Discord.
 
-Quem adiciona o bot a um servidor precisa ter permissão para isso e é responsável por configurar quem pode usar cada função.
+O bot só pode ser usado em servidores autorizados por nós.
 
 ## 3. Regras para gravação
 
 - O bot avisa no canal quando uma gravação começa e só grava a faixa de quem aceitar. Quem não aceitar pode continuar na chamada sem ser gravado.
 - Você pode retirar o seu aceite a qualquer momento, e o bot para de gravar a sua faixa.
 - É proibido usar o bot para gravar alguém sem que a pessoa saiba ou tentar esconder o aviso de gravação.
-- Quem baixa uma gravação é responsável pelo que faz com ela. Antes de publicar ou compartilhar, peça autorização a todos que aparecem no áudio.
-- As gravações são apagadas automaticamente depois de 30 dias. Baixe antes disso o que quiser guardar.
+- Quem recebe uma cópia da gravação é responsável pelo que faz com ela. Antes de publicar ou compartilhar, peça autorização a todos que aparecem no áudio.
+- As gravações ficam no computador do responsável pelo bot, para uso interno da mesa. Você pode pedir a exclusão da sua faixa.
 
 ## 4. Regras para música
 
