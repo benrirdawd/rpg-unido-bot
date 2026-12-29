@@ -85,4 +85,4 @@ A data no topo mostra a versão atual. Mudanças importantes serão avisadas pel
 
 ## 10. Contato
 
-Dúvidas e pedidos sobre seus dados: abra uma issue em [github.com/benrirdawd/rpg-unido-bot](https://github.com/benrirdawd/rpg-unido-bot/issues). A issue é pública, então não coloque dados sensíveis nela. Se for preciso, combinamos um canal privado por ali.
+Dúvidas e pedidos sobre seus dados: fale com a gente no Discord, no usuário **b.001**.

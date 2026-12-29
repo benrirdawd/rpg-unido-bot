@@ -61,4 +61,4 @@ Estes termos seguem as leis do Brasil.
 
 ## 10. Contato
 
-Dúvidas, denúncias ou pedidos de remoção de conteúdo: abra uma issue em [github.com/benrirdawd/rpg-unido-bot](https://github.com/benrirdawd/rpg-unido-bot/issues). A issue é pública, então não coloque dados sensíveis nela. Se for preciso, combinamos um canal privado por ali.
+Dúvidas, denúncias ou pedidos de remoção de conteúdo: fale com a gente no Discord, no usuário **b.001**.
