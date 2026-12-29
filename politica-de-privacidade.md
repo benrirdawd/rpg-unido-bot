@@ -18,13 +18,16 @@ Este é um bot pessoal, para uso interno das mesas de RPG do responsável. Ele n
 | Função | Dados | Para quê | Por quanto tempo |
 |---|---|---|---|
 | Rolagem de dados | ID do usuário e o comando enviado | Mostrar o resultado e manter o histórico da mesa | Enquanto for útil para a mesa, ou até você pedir a exclusão |
+| Leitura em voz alta (`!voz`) | Seu nome no servidor e as mensagens que você escreve no chat onde ligou a função | Ler as mensagens na call | Não guardamos o texto nem o áudio |
 | Música | ID do usuário, canal de voz e a música pedida | Encontrar e tocar o áudio | Só enquanto a fila está ativa |
 | Gravação | Áudio da voz em faixa separada, ID e nome do usuário, servidor, canal, data e horário | Guardar a gravação da sessão | Enquanto for útil para a mesa, ou até você pedir a exclusão |
 | Aceite de gravação | ID do usuário, sua escolha, data e horário | Comprovar quem aceitou ser gravado | Enquanto a gravação existir |
 | Configurações | ID do servidor, canais e cargos escolhidos | Lembrar as preferências do servidor | Enquanto o bot for usado no servidor |
 | Registros técnicos | IDs, comando usado, data, horário e erros | Corrigir falhas e evitar abuso | Enquanto forem úteis para isso |
 
-Para reconhecer comandos e rolagens, o bot recebe as mensagens dos canais que ele pode ver. Cada mensagem é analisada na hora. Não guardamos as conversas do servidor nem as usamos para outra finalidade.
+Para reconhecer comandos, rolagens e contas, o bot recebe as mensagens dos canais que ele pode ver. Cada mensagem é analisada na hora. Não guardamos as conversas do servidor nem as usamos para outra finalidade.
+
+A leitura em voz alta só funciona para quem manda `!voz`, e apenas no chat onde a pessoa mandou. Para parar, basta mandar `!voz` de novo ou sair da call. O áudio é gerado no computador do responsável e transmitido na call pelo Discord. O texto não é enviado a nenhum outro serviço.
 
 ## 2. Como funciona a gravação de voz
 
@@ -43,7 +46,7 @@ Não usamos a sua voz para identificar você nem para criar perfis.
 Seguimos a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018):
 
 - **Gravação de voz:** com o seu consentimento.
-- **Dados, música e configurações:** para prestar o serviço que você pediu.
+- **Dados, leitura em voz alta, música e configurações:** para prestar o serviço que você pediu.
 - **Registros técnicos e de aceite:** por interesse legítimo em manter o bot seguro e comprovar o consentimento.
 
 ## 4. Com quem compartilhamos

@@ -8,7 +8,8 @@ Este é um bot pessoal, para uso interno das mesas de RPG do responsável. Ele n
 
 ## 1. O que o bot faz
 
-- **Dados:** rola dados com somas e modificadores e mostra o resultado no canal.
+- **Dados e contas:** rola dados, faz contas e mostra o resultado no canal.
+- **Leitura em voz alta:** entra na call e lê as mensagens de quem mandou `!voz`, só no chat onde a pessoa mandou.
 - **Música:** entra em canais de voz para tocar o áudio pedido pelos usuários.
 - **Gravação de sessões:** grava a conversa de um canal de voz, com uma faixa de áudio separada para cada participante que aceitar.
 
@@ -37,7 +38,7 @@ Peça apenas conteúdo que você tem o direito de reproduzir. O bot não é dono
 Você não pode usar o bot para:
 
 - violar a lei ou as regras do Discord;
-- assediar, ameaçar, expor ou espionar outras pessoas;
+- assediar, ameaçar, expor ou espionar outras pessoas, inclusive pela leitura em voz alta;
 - sobrecarregar, atacar ou explorar falhas do bot;
 - acessar gravações ou dados de outras pessoas sem autorização.
 
